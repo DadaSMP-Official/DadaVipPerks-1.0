@@ -1,0 +1,27 @@
+name: DadaVipPerks
+version: 1.0.0
+main: it.dadasmp.vipperks.DadaVipPerks
+api-version: "1.20"
+author: DadaSMP
+commands:
+  craft:
+    description: Apre il banco da lavoro VIP.
+    usage: /craft
+    permission: dadavipperks.craft
+  repair:
+    description: Ripara item VIP.
+    usage: /repair [all]
+    permission: dadavipperks.repair
+permissions:
+  dadavipperks.craft:
+    default: false
+  dadavipperks.repair:
+    default: false
+  dadavipperks.repair.rune:
+    default: false
+  dadavipperks.repair.orion:
+    default: false
+  dadavipperks.repair.zenith:
+    default: false
+  dadavipperks.repair.all:
+    default: false
